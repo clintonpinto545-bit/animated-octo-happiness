@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cape Cleaners – Professional Cleaning Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1C3D5A; /* Navy */
+      --secondary: #2BB673; /* Emerald */
+      --accent: #00CFC1; /* Aqua */
+      --text: #333333;
+      --light-bg: #F8F9FA;
+    }
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Open Sans', sans-serif; color: var(--text); line-height: 1.6; background: var(--light-bg);} 
+    h1,h2,h3 {font-family: 'Poppins', sans-serif;}
+    a {text-decoration: none;}header {
+  background: var(--primary);
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+header h1 {font-size: 2.5rem; margin-bottom: 20px;}
+header p {font-size: 1.2rem; margin-bottom: 30px;}
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-primary {background: var(--secondary); color: #fff;}
+.btn-primary:hover {background: #249a5f;}
+.btn-secondary {background: #fff; color: var(--primary); border: 2px solid var(--primary);}
+.btn-secondary:hover {background: var(--accent); color: #fff; border-color: var(--accent);}
+
+section {padding: 60px 20px; max-width: 1100px; margin: auto;}
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.service-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.service-card h3 {color: var(--secondary); margin-bottom: 10px;}
+
+.why-choose {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  border-radius: 10px;
+  padding: 40px 20px;
+}
+.why-choose ul {list-style: none; margin-top: 20px;}
+.why-choose li {margin: 10px 0;}
+
+.testimonials {background: #fff; border-radius: 10px; padding: 40px;}
+.testimonial {margin-bottom: 20px;}
+.testimonial p {font-style: italic;}
+.testimonial span {display: block; margin-top: 5px; font-weight: 600;}
+
+footer {
+  background: var(--primary);
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+}
+footer a {color: var(--accent); margin: 0 5px;}
+
+  </style>
+</head>
+<body>  <!-- Hero Section -->  <header>
+    <h1>Cape Cleaners</h1>
+    <p>Bringing Shine & Freshness to Every Space</p>
+    <a href="#contact" class="btn btn-primary">Book a Cleaning</a>
+    <a href="#contact" class="btn btn-secondary">Get a Free Quote</a>
+  </header>  <!-- About Section -->  <section>
+    <h2>Welcome to Cape Cleaners</h2>
+    <p>At Cape Cleaners, we believe a clean space is the foundation of comfort, productivity, and peace of mind. Serving Cape Town and surrounding areas, our mission is simple: to deliver spotless, reliable, and affordable cleaning services that make every home and business shine.</p>
+  </section>  <!-- Services -->  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>🏠 Residential Cleaning</h3>
+        <p>Routine housekeeping, deep cleaning, and spring cleaning for spotless homes.</p>
+      </div>
+      <div class="service-card">
+        <h3>🏢 Office Cleaning</h3>
+        <p>Professional cleaning for desks, floors, restrooms, and common areas.</p>
+      </div>
+      <div class="service-card">
+        <h3>🧼 Deep Cleaning</h3>
+        <p>Specialized cleaning for kitchens, bathrooms, carpets, and high-touch areas.</p>
+      </div>
+      <div class="service-card">
+        <h3>🪟 Additional Services</h3>
+        <p>Windows, upholstery, move-in/out cleaning, and tailored packages.</p>
+      </div>
+    </div>
+  </section>  <!-- Why Choose Us -->  <section class="why-choose">
+    <h2>Why Choose Cape Cleaners?</h2>
+    <ul>
+      <li>✅ Trusted & Vetted Cleaners</li>
+      <li>✅ Flexible Scheduling</li>
+      <li>✅ Eco-Friendly Products</li>
+      <li>✅ 100% Satisfaction Guarantee</li>
+    </ul>
+  </section>  <!-- Testimonials -->  <section>
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>“Cape Cleaners transformed my apartment! The team was friendly, efficient, and left everything spotless.”</p>
+        <span>– Sarah M.</span>
+      </div>
+      <div class="testimonial">
+        <p>“We’ve been using Cape Cleaners for our office and they are absolutely professional. The difference in cleanliness is noticeable every day.”</p>
+        <span>– David P.</span>
+      </div>
+    </div>
+  </section>  <!-- Contact -->  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +27 (XXX) XXX XXXX</p>
+    <p>💬 WhatsApp: +27 (XXX) XXX XXXX</p>
+    <p>📧 Email: info@capecleaners.co.za</p>
+    <p>📍 Cape Town, Suburbs, and Surrounding Areas</p>
+  </section>  <!-- Footer -->  <footer>
+    <p>&copy; 2025 Cape Cleaners | All Rights Reserved</p>
+    <p>Follow us: <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">LinkedIn</a></p>
+  </footer></body>
+</html>
